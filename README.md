@@ -19,6 +19,7 @@ A collection of unofficial, open-source, native visual novel ports built to feel
 
 - **X (Twitter)** · [@arewhyand](https://x.com/arewhyand)
 - **Discord** · `arewhyand`
+- **Reddit** · [u/arewhyand](https://www.reddit.com/user/arewhyand/)
 
 ## AI disclosure
 
