@@ -6,6 +6,12 @@ A collection of unofficial, open-source visual novel ports built to feel at home
 | --- | --- | --- | --- |
 | **White Album 2** | iOS, Android | Released | Refinement |
 | **Subarashiki Hibi \~Furenzoku Sonzai\~** | iOS, Android | In development | Mobile adaptation |
+| **Evenicle** | iOS, Android | In development | Build setup |
+| **Full Metal Daemon Muramasa** | iOS, Android | Not started | — |
+| **Tsukihime (Remake)** | iOS, Android | Not started | — |
+| **Saya no Uta** | iOS, Android | Not started | — |
+
+**Evenicle** is at the prototype stage. iOS and Android build setup is underway alongside joystick and gyro testing. The first APK is still pending.
 
 ## Releases
 
