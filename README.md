@@ -11,8 +11,6 @@ A collection of unofficial, open-source visual novel ports built to feel at home
 | **Tsukihime (Remake)** | iOS, Android | Not started | — |
 | **Saya no Uta** | iOS, Android | Not started | — |
 
-**Evenicle** is at the prototype stage. iOS and Android build setup is underway alongside joystick and gyro testing. The first APK is still pending.
-
 ## Releases
 
 **White Album 2** · [Latest release](https://github.com/arewhyand/white-album-2-mobile-port/releases/latest) · [Setup and source](https://github.com/arewhyand/white-album-2-mobile-port#readme)
