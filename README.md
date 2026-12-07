@@ -1,6 +1,6 @@
 # VN Ports
 
-A collection of unofficial, open-source, native visual novel ports built to feel at home on iOS and Android. The goal is to preserve the experience of the original while giving each port the polish of a native mobile release. I design the mobile layouts and touch controls myself, test builds by hand, and run QA checks before release. The list is not in any particular order and I mainly prioritize works that I myself want to read first.
+A collection of unofficial, open-source, native visual novel ports built to feel at home on iOS and Android. The goal is to preserve the experience of the original while giving each port the polish of a native mobile release. I design the mobile layouts and touch controls myself, test builds by hand, and run QA checks before release. The list is not in any particular order.
 
 | Project | Platforms | Status | Current focus |
 | --- | --- | --- | --- |
