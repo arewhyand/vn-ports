@@ -1,0 +1,21 @@
+# VN Ports
+
+A collection of unofficial, open-source visual novel ports built to feel at home on iOS and Android. The goal is to preserve the experience of the original while giving each port the polish of a native mobile release. I design the mobile layouts and touch controls myself, test builds by hand, and run QA checks before release.
+
+| Project | Platforms | Status | Current focus |
+| --- | --- | --- | --- |
+| **White Album 2** | iOS, Android | Released | Refinement |
+| **Subarashiki Hibi \~Furenzoku Sonzai\~** | iOS, Android | In development | Mobile adaptation |
+
+## Releases
+
+**White Album 2** · [Latest release](https://github.com/arewhyand/white-album-2-mobile-port/releases/latest) · [Setup and source](https://github.com/arewhyand/white-album-2-mobile-port#readme)
+
+## Contact
+
+- **X (Twitter)** · [@arewhyand](https://x.com/arewhyand)
+- **Discord** · `arewhyand`
+
+## AI disclosure
+
+OpenAI Codex and Anthropic Claude are used in the development of these ports.
