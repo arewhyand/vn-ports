@@ -10,6 +10,11 @@ A collection of unofficial, open-source, native visual novel ports built to feel
 | **Full Metal Daemon Muramasa** | iOS, Android | Not started | — |
 | **Tsukihime (Remake)** | iOS, Android | Not started | — |
 | **Saya no Uta** | iOS, Android | Not started | — |
+| **Rance VI: Collapse of Zeth** | iOS, Android | Not started | — |
+| **Sakura no Uta** | iOS, Android | Not started | — |
+| **Nukitashi** | iOS, Android | Not started | — |
+| **Nukitashi 2** | iOS, Android | Not started | — |
+| **Fate/stay night REMASTERED** | iOS, Android | Not started | — |
 
 ## Releases
 
