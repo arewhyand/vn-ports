@@ -5,7 +5,7 @@ A collection of unofficial, open-source, native visual novel ports built to feel
 | Project | Platforms | Status | Current focus |
 | --- | --- | --- | --- |
 | **White Album 2** | iOS, Android | Released | Refinement |
-| **Subarashiki Hibi \~Furenzoku Sonzai\~** | iOS, Android | In development | Refinement |
+| **Subarashiki Hibi \~Furenzoku Sonzai\~** | iOS, Android | Released | Refinement |
 | **Evenicle** | iOS, Android | In development | Build setup |
 | **Full Metal Daemon Muramasa** | iOS, Android | Not started | — |
 | **Tsukihime (Remake)** | iOS, Android | Not started | — |
