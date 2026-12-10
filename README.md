@@ -7,7 +7,7 @@ A collection of unofficial, open-source, native visual novel ports built to feel
 | **White Album 2** | iOS, Android | Released | Refinement |
 | **Subarashiki Hibi \~Furenzoku Sonzai\~** | iOS, Android | Released | Refinement |
 | **Evenicle** | iOS, Android | In development | Mobile configuration |
-| **Full Metal Daemon Muramasa** | iOS, Android | In development | Build setup |
+| **Full Metal Daemon Muramasa** | iOS, Android | In development | Mobile configuration |
 | **Tsukihime (Remake)** | iOS, Android | Not started | — |
 | **Saya no Uta** | iOS, Android | Not started | — |
 | **Rance VI: Collapse of Zeth** | iOS, Android | Not started | — |
