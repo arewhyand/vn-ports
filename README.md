@@ -15,6 +15,7 @@ A collection of unofficial, open-source, native visual novel ports built to feel
 | **Nukitashi** | iOS, Android | Not started | — |
 | **Nukitashi 2** | iOS, Android | Not started | — |
 | **Fate/stay night REMASTERED** | iOS, Android | Not started | — |
+| **Higurashi When They Cry** | iOS, Android | Not started | — |
 
 ## Releases
 
