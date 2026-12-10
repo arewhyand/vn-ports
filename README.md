@@ -21,7 +21,7 @@ A collection of unofficial, open-source, native visual novel ports built to feel
 
 **White Album 2** · [0.5.3 Build 66](https://github.com/arewhyand/white-album-2-mobile-port/releases/tag/v0.5.3-build.66) · [Latest release](https://github.com/arewhyand/white-album-2-mobile-port/releases/latest) · [Setup and source](https://github.com/arewhyand/white-album-2-mobile-port#readme)
 
-**SubaHibi** · [Latest release](https://github.com/arewhyand/subahibi-mobile-port/releases/latest) · [Setup and source](https://github.com/arewhyand/subahibi-mobile-port#readme)
+**SubaHibi** · [1.0.2 Build 2](https://github.com/arewhyand/subahibi-mobile-port/releases/tag/v1.0.2) · [Latest release](https://github.com/arewhyand/subahibi-mobile-port/releases/latest) · [Setup and source](https://github.com/arewhyand/subahibi-mobile-port#readme)
 
 ## Contact
 
